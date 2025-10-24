@@ -1,0 +1,32 @@
+[
+    {
+        "id":1,
+        "nome": "José",
+        "email": "jose@email.com"
+    },
+    {
+        "id":2,
+        "nome": "Zé",
+        "email": "ze@email.com"
+    },
+    {
+        "id":3,
+        "nome": "Gustavo",
+        "email": "gustavo@email.com"
+    },
+    {
+        "id":4,
+        "nome": "Denis",
+        "email": "denis@email.com"
+    },
+    {
+        "id":5,
+        "nome": "Valeria",
+        "email": "valerie@email.com"
+    },
+    {
+        "id":6,
+        "nome": "Juninho do Pneu",
+        "email": "juninho@email.com"
+    }
+]
