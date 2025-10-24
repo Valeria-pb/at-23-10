@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "nome": "Semana da Computação",
+    "data": "2025-10-20",
+    "local": "Auditório Central",
+    "responsavel": "Prof. Ricardo"
+  },
+  {
+    "id": 2,
+    "nome": "Feira de Inovação Tecnológica",
+    "data": "2025-11-05",
+    "local": "Centro de Convenções",
+    "responsavel": "Eng. Valéria"
+  },
+  {
+    "id": 3,
+    "nome": "Workshop de Programação",
+    "data": "2025-12-02",
+    "local": "Laboratório 3",
+    "responsavel": "Ana Souza"
+  },
+  {
+    "id": 4,
+    "nome": "Palestra sobre Inteligência Artificial",
+    "data": "2025-12-15",
+    "local": "Sala 205",
+    "responsavel": "Dr. Felipe"
+  },
+  {
+    "id": 5,
+    "nome": "Oficina de Robótica",
+    "data": "2026-01-10",
+    "local": "Laboratório de Mecatrônica",
+    "responsavel": "Prof. João"
+  },
+  {
+    "id": 6,
+    "nome": "Encontro de Engenharia da Computação",
+    "data": "2026-02-22",
+    "local": "Auditório B",
+    "responsavel": "Eng. Marina"
+  },
+  {
+    "id": 7,
+    "nome": "Maratona de Hackathon Universitário",
+    "data": "2026-03-05",
+    "local": "Sala de Projetos",
+    "responsavel": "Equipe TechLab"
+  },
+  {
+    "id": 8,
+    "nome": "Seminário de Cibersegurança",
+    "data": "2026-03-18",
+    "local": "Auditório Central",
+    "responsavel": "Lucas Pereira"
+  },
+  {
+    "id": 9,
+    "nome": "Mostra de Projetos Interdisciplinares",
+    "data": "2026-04-12",
+    "local": "Bloco C - Hall de Entrada",
+    "responsavel": "Coordenação UNIVESP"
+  },
+  {
+    "id": 10,
+    "nome": "Treinamento em Banco de Dados MySQL",
+    "data": "2026-05-03",
+    "local": "Laboratório 2",
+    "responsavel": "Prof. Helena"
+  }
+]
